@@ -1,0 +1,27 @@
+{
+    "dataset": "Medical Cost Personal Dataset",
+    "algoritma": "Linear Regression",
+    "target": "charges",
+    "fitur": [
+        "age",
+        "sex",
+        "bmi",
+        "children",
+        "smoker",
+        "region"
+    ],
+    "jumlah_data": 1337,
+    "data_latih": 1069,
+    "data_uji": 268,
+    "pembagian_data": "80:20",
+    "random_state": 42,
+    "MAE": 4177.045561036324,
+    "RMSE": 5956.342894363587,
+    "R2": 0.8069287081198012,
+    "versi_library": {
+        "pandas": "2.2.3",
+        "numpy": "2.3.5",
+        "scikit-learn": "1.8.0",
+        "joblib": "1.5.3"
+    }
+}
