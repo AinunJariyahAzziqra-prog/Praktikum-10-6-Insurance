@@ -68,8 +68,8 @@ with st.form("form_prediksi"):
 
     bmi = st.number_input(
         "BMI (Indeks Massa Tubuh)",
-        min_value=10.0,
-        max_value=60.0,
+        min_value=1.0,
+        max_value=100.0,
         value=25.0,
         step=0.1
     )
